@@ -12,12 +12,14 @@
   --white-color: #feeeef;
   --black-color: #090909;
 
-  --font-sans-serif: system-ui, -apple-system, 'Segoe UI', Roboto,
-    'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif,
-    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-sans-serif:
+    system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', 'Liberation Sans', sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   --font-montserrat: 'Montserrat', 'Montserrat Fallback';
 
-  --box-shadow: 0 2px 2px -1px #0701130a, 0 1px 1px -0.5px #0701130a,
+  --box-shadow:
+    0 2px 2px -1px #0701130a, 0 1px 1px -0.5px #0701130a,
     0 0.5px 0.5px #0701130a, inset 0 2px 8px #ffffff0d,
     inset 0 1px 3px #ffffff1f, inset 0 0.5px 0.5px #ffffff29;
 }
@@ -218,7 +220,9 @@ a {
 
   background-color: var(--white-color);
 
-  transition: backdrop-filter 0.4s ease, box-shadow 0.4s ease;
+  transition:
+    backdrop-filter 0.4s ease,
+    box-shadow 0.4s ease;
   will-change: backdrop-filter, box-shadow;
 }
 
@@ -327,7 +331,10 @@ nav.opened ul {
   font-size: 1rem;
   font-feature-settings: inherit;
 
-  transition: background 0.4s, color 0.4s, border-color 0.4s;
+  transition:
+    background 0.4s,
+    color 0.4s,
+    border-color 0.4s;
 
   cursor: pointer;
   user-select: none;
@@ -913,7 +920,9 @@ h6 {
 
   opacity: 1;
 
-  transition: opacity 0.4s ease, max-height 0.4s ease;
+  transition:
+    opacity 0.4s ease,
+    max-height 0.4s ease;
   will-change: opacity, max-height;
 }
 
@@ -1209,4 +1218,9 @@ footer .section-ending-bottom {
 
 .client-review p:last-of-type {
   margin-bottom: 0;
+}
+
+.financing img {
+  margin-block-start: 4rem;
+  margin-inline: auto;
 }
